@@ -1,7 +1,7 @@
 # User manual
 
-[[toc]]
-
+[[[toc]]
+](https://github.com/RikkaApps/Shizuku-API.git)
 ## Start Shizuku
 
 Shizuku supports startup in the following three ways.
